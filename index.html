@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syed Labeeb Jehanzeb — Academic Excellence</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=DM+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        navy: '#0a1628',
+        navyLight: '#132040',
+        gold: '#c9a84c',
+        goldLight: '#e6d5a0',
+        cream: '#faf8f4',
+        charcoal: '#1a1a2e',
+      },
+      fontFamily: {
+        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+        sans: ['DM Sans', 'Helvetica', 'sans-serif'],
+      }
+    }
+  }
+}
+  </script>
+  <style>
+html { height: 100%; }
+body { height: 100%; margin: 0; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a1628; }
+::-webkit-scrollbar-thumb { background: #c9a84c; border-radius: 3px; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(100%); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.anim-fade-up { animation: fadeUp 0.8s ease-out forwards; }
+.anim-scale-in { animation: scaleIn 0.7s ease-out forwards; }
+.anim-slide-right { animation: slideRight 0.6s ease-out forwards; }
+.anim-float { animation: float 4s ease-in-out infinite; }
+
+.delay-1 { animation-delay: 0.15s; }
+.delay-2 { animation-delay: 0.3s; }
+.delay-3 { animation-delay: 0.45s; }
+.delay-4 { animation-delay: 0.6s; }
+.delay-5 { animation-delay: 0.75s; }
+.delay-6 { animation-delay: 0.9s; }
+
+.gold-shimmer {
+  background: linear-gradient(90deg, #c9a84c 0%, #e6d5a0 40%, #c9a84c 60%, #e6d5a0 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 4s linear infinite;
+}
+
+.glass {
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(201,168,76,0.15);
+}
+
+.glass-light {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(201,168,76,0.2);
+}
+
+.card-hover {
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(10,22,40,0.12), 0 0 0 1px rgba(201,168,76,0.2);
+}
+
+.nav-link {
+  position: relative;
+  transition: color 0.3s;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px; left: 0;
+  width: 0; height: 1.5px;
+  background: #c9a84c;
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-link:hover::after, .nav-link.active::after { width: 100%; }
+.nav-link:hover { color: #c9a84c; }
+
+.divider-gold {
+  width: 60px; height: 2px;
+  background: linear-gradient(90deg, transparent, #c9a84c, transparent);
+  margin: 0 auto;
+}
+
+.hero-photo-ring {
+  animation: pulse-gold 3s ease-in-out infinite;
+}
+
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.3); }
+  50% { box-shadow: 0 0 20px 5px rgba(201,168,76,0.15); }
+}
+
+.btn-premium {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+.btn-premium::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  transition: left 0.5s;
+}
+.btn-premium:hover::before { left: 100%; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app-wrapper" class="w-full h-full flex flex-col bg-white" style="font-family: 'DM Sans', sans-serif;">
+   <nav id="main-nav" class="sticky top-0 left-0 right-0 z-50 transition-all duration-500" style="background: rgba(10,22,40,0.95); backdrop-filter: blur(12px);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex items-center justify-between h-16">
+      <a href="#" class="font-serif text-xl font-bold text-gold tracking-wide">SLJ</a> <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none"><i data-lucide="menu" class="w-6 h-6"></i></button>
+      <div class="hidden md:flex items-center space-x-1" id="nav-links-desktop">
+       <button onclick="navigate('home')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Home</button> <button onclick="navigate('about')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">About</button> <button onclick="navigate('journey')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Journey</button> <button onclick="navigate('achievements')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Achievements</button> <button onclick="navigate('strengths')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Strengths</button> <button onclick="navigate('goals')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Goals</button> <button onclick="navigate('values')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Values</button> <button onclick="navigate('quote')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Quote</button> <button onclick="navigate('blogs')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Blogs</button> <button onclick="navigate('testimonials')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Testimonials</button> <button onclick="navigate('contact')" class="nav-link px-3 py-2 text-xs text-white/80 tracking-wide rounded hover:bg-white/5">Contact</button>
+      </div>
+     </div>
+     <div id="mobile-menu" class="md:hidden hidden pb-4">
+      <div class="flex flex-col space-y-2">
+       <button onclick="navigate('home'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Home</button> <button onclick="navigate('about'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">About</button> <button onclick="navigate('journey'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Journey</button> <button onclick="navigate('achievements'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Achievements</button> <button onclick="navigate('strengths'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Strengths</button> <button onclick="navigate('goals'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Goals</button> <button onclick="navigate('values'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Values</button> <button onclick="navigate('quote'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Quote</button> <button onclick="navigate('blogs'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Blogs</button> <button onclick="navigate('testimonials'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Testimonials</button> <button onclick="navigate('contact'); closeMobileMenu();" class="px-4 py-2 text-sm text-white/80 hover:text-gold text-left">Contact</button>
+      </div>
+     </div>
+    </div>
+   </nav>
+   <div id="pages-container" class="flex-1 overflow-hidden relative">
+    <section id="home-page" class="page-content absolute inset-0 w-full overflow-auto" style="background: linear-gradient(135deg, #0a1628 0%, #132040 40%, #0a1628 100%);">
+     <div class="relative min-h-full">
+      <div class="absolute inset-0 overflow-hidden pointer-events-none">
+       <div class="absolute top-20 right-10 w-72 h-72 rounded-full opacity-10" style="background: radial-gradient(circle, #c9a84c, transparent 70%);"></div>
+       <div class="absolute bottom-20 left-10 w-96 h-96 rounded-full opacity-5" style="background: radial-gradient(circle, #c9a84c, transparent 70%);"></div>
+       <div class="absolute top-1/3 left-1/4 w-1 h-1 bg-gold/30 rounded-full anim-float"></div>
+       <div class="absolute top-1/2 right-1/3 w-1.5 h-1.5 bg-gold/20 rounded-full anim-float delay-2"></div>
+       <div class="absolute bottom-1/3 left-1/2 w-1 h-1 bg-gold/25 rounded-full anim-float delay-4"></div>
+      </div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-20 flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-16 min-h-full">
+       <div class="flex-1 text-center lg:text-left order-2 lg:order-1">
+        <p class="text-gold/70 text-sm tracking-[0.3em] uppercase mb-4 anim-fade-up">— Introducing —</p>
+        <h1 id="hero-name" class="font-serif text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold text-white leading-tight mb-4 anim-fade-up delay-1">Syed Labeeb<br><span class="gold-shimmer">Jehanzeb</span></h1>
+        <div class="divider-gold mb-6 lg:mx-0 anim-fade-up delay-2"></div>
+        <p id="hero-subtitle" class="font-serif text-xl sm:text-2xl text-gold italic mb-4 anim-fade-up delay-2">Academic Excellence</p>
+        <p id="hero-tagline" class="text-white/60 text-base sm:text-lg max-w-lg mx-auto lg:mx-0 mb-6 leading-relaxed anim-fade-up delay-3">A dedicated 10-year-old from Mardan, Pakistan, known for discipline, consistency, character, and academic excellence. My journey is defined by unwavering commitment to excellence, a deep respect for values and integrity, and an ambition that extends far beyond the classroom. From early childhood, I understood that true success is built not on talent alone, but on the foundation of discipline, hard work, and genuine character. Every day, I strive to embody these principles in everything I do—whether in my academic pursuits, my personal relationships, or my contributions to my community. I believe that education is not merely about accumulating grades or certificates; it's about developing the mind, strengthening the character, and preparing for a life of meaningful impact. My aspirations extend beyond personal achievement. I dream of becoming a successful businessman who creates value and opportunity for others, while simultaneously serving my nation as a CSS officer, contributing to governance and national development. These dual aspirations drive my daily efforts to build the knowledge, skills, and character necessary for leadership at the highest levels. At my core, I am guided by the values instilled in my Syed family heritage—integrity, honour, respect, and a commitment to excellence. These principles are not abstract concepts to me; they shape my decisions, guide my actions, and define who I am becoming. I carry my family name with pride and responsibility, understanding that every achievement and every action reflects not just on me, but on the legacy I represent and the future I'm building. I am a proud member of the Saadat family, an honourable lineage known throughout history for producing scholars, leaders, and individuals of profound integrity and wisdom. The Saadat heritage is one of spiritual depth, intellectual excellence, and unwavering commitment to justice and righteousness. This legacy shapes not just my ambitions but my entire approach to life. I understand that I am not building my future in isolation; I am building it as part of a continuum of excellence that stretches back through generations and will extend forward through my contributions. What sets me apart from my peers is not just my academic performance, though that is consistently exceptional. It is my unwavering commitment to growth, my respect for tradition combined with progressive thinking, and my understanding that true success requires excellence in multiple dimensions of life. I maintain rigorous daily routines that balance intensive academic study with physical fitness, reading, and family time. I approach each day with intention and purpose, viewing every experience as an opportunity to learn and improve. My teachers and mentors consistently note that I possess unusual maturity for my age—a clarity of vision and purpose that many adults never develop. I am not content with merely achieving good grades; I am committed to genuine learning, to understanding concepts deeply, and to developing the critical thinking skills that will define my future. This commitment to excellence, combined with my values-driven approach to life, creates a unique foundation for the extraordinary achievements I am confident lie ahead. Living in Mardan has deeply influenced who I am becoming. This historic city, with its rich cultural heritage and strong educational traditions, has instilled in me a profound appreciation for learning and community. The environment around me constantly reminds me that education is not a privilege to be taken lightly but a responsibility and an opportunity to grow and contribute meaningfully. My story is just beginning, but the trajectory is already clear. I am not just preparing for success—I am building the character, knowledge, and habits that will enable me to make a meaningful impact on my family, my community, and my nation. Every day is an opportunity to become better, to learn more, and to move closer to the vision I hold for my future.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start anim-fade-up delay-4">
+         <button onclick="navigate('journey')" class="btn-premium inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-gold text-navy font-semibold text-sm tracking-wide rounded-full hover:bg-goldLight hover:shadow-lg"><i data-lucide="compass" class="w-4 h-4"></i> Explore My Journey</button> <button onclick="navigate('blogs')" class="btn-premium inline-flex items-center justify-center gap-2 px-8 py-3.5 border border-gold/40 text-gold font-semibold text-sm tracking-wide rounded-full hover:bg-gold/10"><i data-lucide="book-open" class="w-4 h-4"></i> Read Blogs</button>
+        </div>
+       </div>
+       <div class="flex-shrink-0 order-1 lg:order-2 anim-scale-in delay-2">
+        <div class="hero-photo-ring relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full p-1.5" style="background: linear-gradient(135deg, #c9a84c, #e6d5a0, #c9a84c);">
+         <div class="w-full h-full rounded-full overflow-hidden border-4 border-navy bg-gradient-to-br from-navyLight to-navy flex items-center justify-center"><img src="https://drive.google.com/thumbnail?id=1i3gORJnQYP4EaK0Yp0wX8kNF9HloS7lx&amp;sz=w500" alt="Syed Labeeb Jehanzeb" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=&quot;w-full h-full flex items-center justify-center&quot;><span class=&quot;font-serif text-6xl text-gold&quot;>SLJ</span></div>';">
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="about-page" class="page-content absolute inset-0 w-full overflow-auto hidden" style="background: #faf8f4;">
+     <div class="min-h-full py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-16">
+        <p class="text-gold text-sm tracking-[0.3em] uppercase mb-3">Get To Know Me</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-navy mb-4">About Me</h2>
+        <div class="divider-gold"></div>
+       </div>
+       <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+        <div class="flex-shrink-0">
+         <div class="relative w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden shadow-xl bg-gradient-to-br from-navyLight to-navy flex items-center justify-center" style="box-shadow: 0 25px 60px rgba(10,22,40,0.15);"><img src="https://drive.google.com/thumbnail?id=1i3gORJnQYP4EaK0Yp0wX8kNF9HloS7lx&amp;sz=w300" alt="Syed Labeeb Jehanzeb" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<span class=&quot;font-serif text-4xl text-gold&quot;>SLJ</span>';">
+         </div>
+        </div>
+        <div class="flex-1">
+         <p id="about-text" class="text-charcoal/80 text-base sm:text-lg leading-relaxed mb-6">Syed Labeeb Jehanzeb is a student of exceptional character, driven by an unwavering commitment to discipline, hard work, and academic excellence. Coming from a respected Syed (Saadat) family background rooted in values of integrity and honour, Labeeb carries forward a legacy of distinction and purpose. His academic journey is defined not merely by grades, but by a genuine passion for learning, consistent self-improvement, and an ambition that reaches far beyond the classroom. With a focused mindset and a humble spirit, he embodies the qualities of a future leader—one who understands that true greatness is built through perseverance, character, and an unrelenting pursuit of excellence.</p>
+         <div class="flex flex-wrap gap-3"><span class="px-4 py-1.5 bg-navy/5 text-navy text-xs font-semibold tracking-wide rounded-full border border-navy/10">Disciplined</span><span class="px-4 py-1.5 bg-navy/5 text-navy text-xs font-semibold tracking-wide rounded-full border border-navy/10">Ambitious</span><span class="px-4 py-1.5 bg-navy/5 text-navy text-xs font-semibold tracking-wide rounded-full border border-navy/10">Focused</span><span class="px-4 py-1.5 bg-gold/10 text-gold text-xs font-semibold tracking-wide rounded-full border border-gold/20">Academic Excellence</span>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="journey-page" class="page-content absolute inset-0 w-full overflow-auto hidden" style="background: linear-gradient(180deg, #0a1628 0%, #132040 100%);">
+     <div class="min-h-full py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-16">
+        <p class="text-gold text-sm tracking-[0.3em] uppercase mb-3">Path of Growth</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-white mb-4">Academic Journey</h2>
+        <div class="divider-gold"></div>
+       </div>
+       <div class="space-y-12">
+        <div class="glass rounded-2xl p-8 card-hover"><span class="text-gold text-xs font-bold tracking-widest uppercase">Foundation Years</span>
+         <h3 class="font-serif text-2xl text-white font-bold mt-3 mb-4">Primary Education &amp; Early Development</h3>
+         <p class="text-white/50 text-base leading-relaxed mb-4">Labeeb's academic journey began with exceptional promise. From his earliest days in school, he demonstrated remarkable focus and intellectual capability that set him apart from his peers. During his primary education years, he didn't just accumulate good grades—he developed a genuine love for learning that would become the cornerstone of his entire educational philosophy. His teachers observed not just a bright student, but a young learner who asked thoughtful questions, pursued answers with curiosity, and demonstrated understanding that went beyond mere memorization. These formative years were crucial in establishing the habits and mindset that continue to define him. He learned to approach challenges systematically, to persist through difficulties, and to view setbacks as opportunities for growth. His parents fostered an environment at home that supported his academic pursuits while also emphasizing the importance of character development. They taught him that true excellence encompasses not just academic achievement but moral integrity, respect for others, and a commitment to contributing positively to society. During these foundation years, Labeeb also developed a strong work ethic that would become his trademark. He understood the connection between effort and results, between discipline and success. Rather than relying on innate talent alone, he invested consistent effort into his studies, reviewing concepts thoroughly, completing assignments meticulously, and seeking clarification whenever something was unclear. This approach transformed him from simply a bright student into a truly excellent student—one who achieved outstanding results through a combination of ability and dedication.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 card-hover"><span class="text-gold text-xs font-bold tracking-widest uppercase">Growth Phase</span>
+         <h3 class="font-serif text-2xl text-white font-bold mt-3 mb-4">Current Excellence &amp; Future Trajectory</h3>
+         <p class="text-white/50 text-base leading-relaxed mb-4">As Labeeb progresses through his academic journey, the trajectory is unmistakably upward. He continues to set the standard for academic excellence, but what's most impressive is how he's managing the increasing complexity and demands of higher education. He doesn't just maintain his top rankings—he's building deeper knowledge, developing more sophisticated thinking skills, and cultivating the kind of intellectual maturity that will serve him throughout his life. Currently, Labeeb is navigating the delicate balance between intense academic rigor and personal development. He understands that being a well-rounded individual requires more than just excellent grades. He allocates time to physical fitness, recognizing that a healthy body supports a sharp mind. He engages in extracurricular activities that build leadership skills and social awareness. He reads broadly across diverse subjects, expanding his intellectual horizons beyond the curriculum. He maintains strong family bonds and respects the traditions and values that form his cultural identity. What's particularly noteworthy about Labeeb's current phase is his strategic thinking about his future. Even at his young age, he's not passively drifting through school; he's actively planning his trajectory. He's identifying the skills and knowledge he'll need for his aspirations of becoming a successful businessman and CSS officer. He's studying the subjects and developing the competencies that will be crucial for these paths. He's learning from mentors, observing successful individuals, and gradually building the network and experience that will support his future endeavors. Labeeb's present excellence is not a plateau but a launchpad. The foundation he's building now—the discipline, the knowledge, the habits, the values—will compound over time. Each year of consistent excellence in his studies, combined with his growth in character and skills, is positioning him not just for academic success but for the kind of real-world impact and achievement that truly matters. Teachers and mentors who observe him see not just a high-achieving student but a young person with the potential to accomplish extraordinary things in whatever field he pursues.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="achievements-page" class="page-content absolute inset-0 w-full overflow-auto hidden bg-white">
+     <div class="min-h-full py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-16">
+        <p class="text-gold text-sm tracking-[0.3em] uppercase mb-3">Milestones</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-navy mb-4">Achievements</h2>
+        <div class="divider-gold"></div>
+       </div>
+       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="glass-light rounded-2xl p-8 text-center card-hover">
+         <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="trophy" class="w-8 h-8 text-gold"></i>
+         </div>
+         <h3 class="font-serif text-xl font-bold text-navy mb-2">Academic Excellence Award</h3>
+         <p class="text-charcoal/60 text-sm leading-relaxed">Consistently recognized for outstanding academic performance and maintaining top positions in class rankings.</p>
+        </div>
+        <div class="glass-light rounded-2xl p-8 text-center card-hover">
+         <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="award" class="w-8 h-8 text-gold"></i>
+         </div>
+         <h3 class="font-serif text-xl font-bold text-navy mb-2">School Recognition</h3>
+         <p class="text-charcoal/60 text-sm leading-relaxed">Honoured for exemplary conduct, academic dedication, and serving as a role model for fellow students.</p>
+        </div>
+        <div class="glass-light rounded-2xl p-8 text-center card-hover">
+         <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="medal" class="w-8 h-8 text-gold"></i>
+         </div>
+         <h3 class="font-serif text-xl font-bold text-navy mb-2">Competition Performer</h3>
+         <p class="text-charcoal/60 text-sm leading-relaxed">Showcasing analytical thinking and problem-solving skills in academic competitions and inter-school events.</p>
+        </div>
+        <div class="glass-light rounded-2xl p-8 text-center card-hover">
+         <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="star" class="w-8 h-8 text-gold"></i>
+         </div>
+         <h3 class="font-serif text-xl font-bold text-navy mb-2">Mathematics Excellence</h3>
+         <p class="text-charcoal/60 text-sm leading-relaxed">Outstanding performance and deep understanding demonstrated in advanced mathematics and analytical problem-solving.</p>
+        </div>
+        <div class="glass-light rounded-2xl p-8 text-center card-hover">
+         <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="book-open" class="w-8 h-8 text-gold"></i>
+         </div>
+         <h3 class="font-serif text-xl font-bold text-navy mb-2">Literary Achievements</h3>
+         <p class="text-charcoal/60 text-sm leading-relaxed">Recognized for exceptional performance in literature and language studies with thoughtful critical analysis.</p>
+        </div>
+        <div class="glass-light rounded-2xl p-8 text-center card-hover">
+         <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="beaker" class="w-8 h-8 text-gold"></i>
+         </div>
+         <h3 class="font-serif text-xl font-bold text-navy mb-2">Science Innovation</h3>
+         <p class="text-charcoal/60 text-sm leading-relaxed">Excellence in scientific thinking and experimental methodology with meticulous observation and documentation.</p>
+        </div>
+        <div class="glass-light rounded-2xl p-8 text-center card-hover">
+         <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="users" class="w-8 h-8 text-gold"></i>
+         </div>
+         <h3 class="font-serif text-xl font-bold text-navy mb-2">Leadership in Activities</h3>
+         <p class="text-charcoal/60 text-sm leading-relaxed">Natural leader who inspires and guides peers through school activities, debates, and cultural events.</p>
+        </div>
+        <div class="glass-light rounded-2xl p-8 text-center card-hover">
+         <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="heart" class="w-8 h-8 text-gold"></i>
+         </div>
+         <h3 class="font-serif text-xl font-bold text-navy mb-2">Character Development</h3>
+         <p class="text-charcoal/60 text-sm leading-relaxed">Exemplary integrity, compassion, and ethical conduct that defines his relationships and daily interactions.</p>
+        </div>
+        <div class="glass-light rounded-2xl p-8 text-center card-hover">
+         <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="zap" class="w-8 h-8 text-gold"></i>
+         </div>
+         <h3 class="font-serif text-xl font-bold text-navy mb-2">Discipline &amp; Consistency</h3>
+         <p class="text-charcoal/60 text-sm leading-relaxed">Remarkable self-discipline and consistent effort that demonstrates commitment to excellence across all endeavors.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="strengths-page" class="page-content absolute inset-0 w-full overflow-auto hidden" style="background: #faf8f4;">
+     <div class="min-h-full py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-16">
+        <p class="text-gold text-sm tracking-[0.3em] uppercase mb-3">Core Qualities</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-navy mb-4">Strengths</h2>
+        <div class="divider-gold"></div>
+       </div>
+       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
+        <div class="bg-white rounded-2xl p-6 text-center card-hover shadow-sm border border-gold/10">
+         <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy flex items-center justify-center"><i data-lucide="shield-check" class="w-5 h-5 text-gold"></i>
+         </div>
+         <h4 class="font-semibold text-navy text-sm">Discipline</h4>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center card-hover shadow-sm border border-gold/10">
+         <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy flex items-center justify-center"><i data-lucide="repeat" class="w-5 h-5 text-gold"></i>
+         </div>
+         <h4 class="font-semibold text-navy text-sm">Consistency</h4>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center card-hover shadow-sm border border-gold/10">
+         <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy flex items-center justify-center"><i data-lucide="zap" class="w-5 h-5 text-gold"></i>
+         </div>
+         <h4 class="font-semibold text-navy text-sm">Confidence</h4>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center card-hover shadow-sm border border-gold/10">
+         <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy flex items-center justify-center"><i data-lucide="target" class="w-5 h-5 text-gold"></i>
+         </div>
+         <h4 class="font-semibold text-navy text-sm">Focus</h4>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center card-hover shadow-sm border border-gold/10">
+         <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy flex items-center justify-center"><i data-lucide="clock" class="w-5 h-5 text-gold"></i>
+         </div>
+         <h4 class="font-semibold text-navy text-sm">Time Management</h4>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center card-hover shadow-sm border border-gold/10">
+         <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy flex items-center justify-center"><i data-lucide="message-circle" class="w-5 h-5 text-gold"></i>
+         </div>
+         <h4 class="font-semibold text-navy text-sm">Communication</h4>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center card-hover shadow-sm border border-gold/10">
+         <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy flex items-center justify-center"><i data-lucide="lightbulb" class="w-5 h-5 text-gold"></i>
+         </div>
+         <h4 class="font-semibold text-navy text-sm">Problem-Solving</h4>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center card-hover shadow-sm border border-gold/10">
+         <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy flex items-center justify-center"><i data-lucide="gem" class="w-5 h-5 text-gold"></i>
+         </div>
+         <h4 class="font-semibold text-navy text-sm">Excellence</h4>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="goals-page" class="page-content absolute inset-0 w-full overflow-auto hidden" style="background: linear-gradient(135deg, #0a1628 0%, #132040 50%, #0a1628 100%);">
+     <div class="min-h-full py-24">
+      <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+       <p class="text-gold text-sm tracking-[0.3em] uppercase mb-3">Future Vision</p>
+       <h2 class="font-serif text-4xl sm:text-5xl font-bold text-white mb-4">Goals &amp; Aspirations</h2>
+       <div class="divider-gold mb-10"></div>
+       <div class="glass rounded-3xl p-8 sm:p-12">
+        <div class="flex justify-center gap-6 mb-8">
+         <div class="w-16 h-16 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="briefcase" class="w-7 h-7 text-gold"></i>
+         </div>
+         <div class="w-16 h-16 rounded-2xl bg-gold/10 flex items-center justify-center"><i data-lucide="landmark" class="w-7 h-7 text-gold"></i>
+         </div>
+        </div>
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-4">Aspiring Businessman &amp; CSS Officer</h3>
+        <div class="divider-gold my-6"></div>
+        <p id="goals-text" class="text-white/60 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto mb-6">With a strong commitment to discipline, excellence, and continuous growth, I aspire to build a successful future as a businessman while also pursuing the path of a CSS officer, combining ambition, leadership, service, and integrity. My vision for the future is ambitious yet grounded in realistic planning and strategic thinking. The path of becoming a successful businessman appeals to me because it represents innovation, visionary thinking, and the ability to create significant value for others while building something meaningful and enduring that stands the test of time. I'm fascinated by how businesses solve real-world problems, create employment opportunities, drive economic growth, and contribute to societal development. In this role, I would apply my analytical skills, relentless work ethic, and unwavering integrity to build enterprises that not only generate profit but also make a positive and lasting difference in society. I believe that true business success comes from understanding people deeply, serving their needs authentically, and building organizations where integrity is never compromised for short-term gains. Simultaneously, the CSS (Civil Service of Pakistan) officer pathway represents my burning desire for public service and nation-building. CSS officers serve as the backbone of Pakistan's administrative system, shaping policies, implementing crucial reforms, and directly impacting millions of lives through their decisions and leadership. The combination of power and responsibility in this role resonates deeply with my core values. I'm drawn to the idea of serving my country with distinction, working within systems to create positive, transformative change, and contributing to national development and progress at the highest levels of governance. I see CSS service not as a career but as a calling—an opportunity to ensure that governance serves the people justly and that resources are managed wisely for the benefit of all. What makes these dual aspirations cohesive rather than contradictory is my underlying philosophy: excellence and integrity must be the foundation of all endeavors. Whether I'm running a business or serving as a CSS officer, my commitment would be identical—to uphold the highest standards of ethics, to serve others before serving myself, to make decisions based on principles rather than expediency, and to approach every responsibility with the seriousness and dedication it deserves. These two paths, though different in structure, share the same DNA: creating value, serving others, and contributing meaningfully to my nation's progress. To achieve these goals, I'm already taking concrete and deliberate steps. Academically, I'm strengthening my knowledge in subjects crucial for both paths—economics, history, political science, Urdu, English, and mathematics. I'm developing my communication skills through debate competitions and public speaking, understanding that articulate communication is essential for both business and governance leadership. I'm reading extensively about business, governance, economics, and leadership to understand how successful people in these fields think, operate, and make decisions. I'm learning from mentors who can provide guidance, perspective, and real-world insights into both paths. I'm also cultivating the character traits essential for success in either field: discipline ensures I maintain focus on long-term goals despite daily distractions and temptations; integrity means I refuse to take shortcuts or compromise my values for short-term gains; empathy helps me understand others' needs and perspectives, crucial for business relationships and equitable governance; resilience prepares me for the inevitable challenges and setbacks that accompany ambitious pursuits. My timeline for achieving these goals is realistic and thoughtfully structured. In my immediate high school years, I'm concentrating on academic excellence and developing foundational skills in leadership, communication, and critical thinking. I'm building strong relationships with mentors who can guide me and learning from their experiences. In college, I'll pursue a field of study that supports both pathways—perhaps business administration, economics, public policy, or a related field that builds the knowledge base I'll need. I'll also seek internship opportunities and real-world experience in both business and public sector environments to deepen my understanding and test my assumptions. After completing my studies, I'll have the flexibility to pursue either the business path first and then CSS service, or to pursue CSS immediately, or potentially to find innovative ways to integrate both perspectives throughout my career. What matters most is that I'm building the comprehensive foundation now that will enable both options and keep my future open to different possibilities. I'm not allowing myself to be constrained by conventional thinking. Many people assume you must choose between business and public service, but I believe a life dedicated to excellence can encompass both, either sequentially or in innovative combinations. I envision a future where I contribute meaningfully to Pakistan's economic development through successful business ventures that create jobs, drive innovation, and serve communities. In parallel or sequentially, I see myself serving in governance roles where I can influence policy from within, ensure equitable resource distribution, and help build institutional systems that serve citizens justly. These aren't mutually exclusive—they're complementary expressions of my commitment to excellence and service. My business experience would make me a more effective administrator, understanding real-world economic constraints and opportunities. My governance experience would make me a more ethical and conscientious businessman, understanding broader social implications of business decisions. Through these dual pathways, I aim to prove that success and service, ambition and integrity, and personal achievement and national contribution can be harmoniously combined. This is my goal: to build a legacy not just of personal success and financial achievement, but of meaningful contribution to others' lives and to my nation's development. I want to be remembered not for what I accumulated, but for what I contributed—for the opportunities I created, the lives I touched, the systems I helped improve, and the example I set of what it means to pursue excellence while maintaining unwavering integrity. My Saadat heritage reminds me that this is not an impossible dream. My ancestors balanced achievement with service, ambition with humility, success with contribution. I am building my life consciously in that tradition. Every decision I make today, every subject I master, every relationship I cultivate, every principle I refuse to compromise—all of these are building blocks toward the future I envision. I am not just hoping this future comes to pass; I am actively constructing it through consistent, purposeful effort and unwavering commitment to the principles that matter most.</p>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="values-page" class="page-content absolute inset-0 w-full overflow-auto hidden bg-white">
+     <div class="min-h-full py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-16">
+        <p class="text-gold text-sm tracking-[0.3em] uppercase mb-3">Guiding Principles</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-navy mb-4">Values</h2>
+        <div class="divider-gold"></div>
+       </div>
+       <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
+        <div class="text-center p-6">
+         <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-cream flex items-center justify-center border border-gold/20"><i data-lucide="heart" class="w-6 h-6 text-gold"></i>
+         </div>
+         <h4 class="font-serif text-lg font-bold text-navy">Respect</h4>
+         <p class="text-charcoal/50 text-xs mt-1">For all people</p>
+        </div>
+        <div class="text-center p-6">
+         <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-cream flex items-center justify-center border border-gold/20"><i data-lucide="shield" class="w-6 h-6 text-gold"></i>
+         </div>
+         <h4 class="font-serif text-lg font-bold text-navy">Integrity</h4>
+         <p class="text-charcoal/50 text-xs mt-1">In every action</p>
+        </div>
+        <div class="text-center p-6">
+         <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-cream flex items-center justify-center border border-gold/20"><i data-lucide="hand-metal" class="w-6 h-6 text-gold"></i>
+         </div>
+         <h4 class="font-serif text-lg font-bold text-navy">Humility</h4>
+         <p class="text-charcoal/50 text-xs mt-1">Grounded spirit</p>
+        </div>
+        <div class="text-center p-6">
+         <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-cream flex items-center justify-center border border-gold/20"><i data-lucide="star" class="w-6 h-6 text-gold"></i>
+         </div>
+         <h4 class="font-serif text-lg font-bold text-navy">Excellence</h4>
+         <p class="text-charcoal/50 text-xs mt-1">Pursuit of best</p>
+        </div>
+        <div class="text-center p-6">
+         <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-cream flex items-center justify-center border border-gold/20"><i data-lucide="home" class="w-6 h-6 text-gold"></i>
+         </div>
+         <h4 class="font-serif text-lg font-bold text-navy">Family Values</h4>
+         <p class="text-charcoal/50 text-xs mt-1">Strong roots</p>
+        </div>
+        <div class="text-center p-6">
+         <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-cream flex items-center justify-center border border-gold/20"><i data-lucide="flame" class="w-6 h-6 text-gold"></i>
+         </div>
+         <h4 class="font-serif text-lg font-bold text-navy">Hard Work</h4>
+         <p class="text-charcoal/50 text-xs mt-1">Relentless effort</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="quote-page" class="page-content absolute inset-0 w-full overflow-auto hidden" style="background: #faf8f4;">
+     <div class="min-h-full py-24 flex items-center justify-center">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+       <div class="w-16 h-16 mx-auto mb-8 rounded-full bg-gold/10 flex items-center justify-center border border-gold/20"><i data-lucide="quote" class="w-7 h-7 text-gold"></i>
+       </div>
+       <blockquote id="quote-text" class="font-serif text-2xl sm:text-3xl lg:text-4xl font-medium text-navy leading-relaxed italic mb-8">
+        "The future belongs to those who believe in the beauty of their dreams and pursue them with unwavering discipline and integrity, never compromising their values in the pursuit of success. True greatness is built not on shortcuts, but on consistent effort, genuine character, and a commitment to excellence in all that we undertake."
+       </blockquote>
+       <div class="divider-gold mb-4"></div>
+       <p class="text-charcoal/50 text-sm tracking-widest uppercase mb-12">— Words to Live By —</p>
+       <div class="space-y-8 max-w-3xl mx-auto">
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"Success is not final, and failure is not fatal. It is the courage to continue that counts. In every setback lies the seed of an equivalent opportunity for greater achievement."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on resilience and perseverance</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"Excellence is not a destination; it is a journey. The pursuit of excellence in small things, done consistently with dedication, eventually leads to excellence in the greatest things."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on building greatness through discipline</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"Your character is your destiny. Build it through consistent choices, through integrity in moments when no one is watching, and through a commitment to being better today than you were yesterday."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on character development</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"The greatest victories are won not on the battlefield of competition with others, but in the inner battlefield where you overcome your own fears, doubts, and limitations."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on personal triumph</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"Discipline is not punishment; it is the manifestation of self-respect. When you discipline yourself, you are honoring your own potential and the commitment you've made to your aspirations."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on the power of self-discipline</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"Education is the most powerful weapon for changing the world. But true education is not about acquiring information; it is about developing wisdom, judgment, and the character to use your knowledge for good."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on the purpose of learning</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"Your legacy is not what you accumulate, but what you contribute. The measure of your success is not what you have achieved for yourself, but how you have served others and uplifted your community."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on meaningful contribution</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"In every moment, you are becoming someone. Make sure you are becoming the person you truly wish to be, not the person circumstances push you toward. Your choices today shape your identity tomorrow."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on intentional living</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"The world does not need another person pursuing success at any cost. What it desperately needs are people of integrity who pursue excellence while maintaining their principles, their values, and their humanity."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on principled success</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gold/10">
+         <p class="text-navy font-serif text-lg italic mb-3">"You are not just building a career or accumulating achievements. You are building a life. Make sure it is a life worth living—one filled with purpose, integrity, growth, and the satisfaction of knowing you gave your absolute best to everything you undertook."</p>
+         <p class="text-charcoal/60 text-sm">— A reflection on living fully</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="blogs-page" class="page-content absolute inset-0 w-full overflow-auto hidden" style="background: #faf8f4;">
+     <div class="min-h-full py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-16">
+        <p class="text-gold text-sm tracking-[0.3em] uppercase mb-3">Thoughts &amp; Insights</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-navy mb-4">Blog Articles</h2>
+        <div class="divider-gold mb-6"></div>
+        <p id="blogs-intro" class="text-charcoal/60 max-w-3xl mx-auto mb-4 leading-relaxed">A collection of articles on academic excellence, personal development, and achieving success through discipline and dedication. These pieces explore the principles and practices that contribute to genuine achievement, meaningful growth, and the development of character that transcends academic boundaries. Through these articles, I share insights gained from my own journey and reflections on topics that matter most for building a successful and fulfilling life.</p>
+       </div>
+       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center"><i data-lucide="brain" class="w-12 h-12 text-gold"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Learning</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Mastering Effective Study Techniques</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Discover science-backed study methods that enhance retention and accelerate learning. Effective studying is not about spending endless hours with textbooks—it's about using your time strategically. This article explores proven techniques like active recall, spaced repetition, interleaving, and the Feynman Technique. Learn how to structure your study sessions for maximum effectiveness, how to take notes that actually help you remember, and how to maintain focus during long study periods. Whether you're preparing for major exams or building deep understanding of complex subjects, these methods will transform your academic performance.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-gold to-goldLight flex items-center justify-center"><i data-lucide="target" class="w-12 h-12 text-navy"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Goals</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Setting Meaningful Goals</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Learn how to set realistic and motivating goals that drive real achievement. Many people set goals but fail to achieve them because the goals lack clarity, specificity, or alignment with their values. This article guides you through the SMART framework—making goals Specific, Measurable, Achievable, Relevant, and Time-bound. Explore how to break large ambitions into manageable milestones, how to track progress effectively, and how to stay motivated when obstacles arise. Discover the difference between outcome goals and process goals, and why focusing on the process often leads to better results.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center"><i data-lucide="clock" class="w-12 h-12 text-gold"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Time</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Mastering Your Schedule</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Practical techniques for time management that balance academics with personal growth. Time is the most precious resource, and how you manage it determines whether you achieve your ambitions or merely drift through life. This article presents practical strategies for prioritization, scheduling, and maintaining focus despite distractions. Learn how to identify your most important activities and protect time for them. Discover techniques for fighting procrastination, managing your energy throughout the day, and building routines that support your goals.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-gold to-goldLight flex items-center justify-center"><i data-lucide="zap" class="w-12 h-12 text-navy"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Discipline</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Building Unbreakable Discipline</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Discipline is the bridge between your goals and your accomplishments. True discipline is not about punishment or restriction; it's about self-mastery and directing your efforts toward what truly matters. This article explores how to develop iron-clad discipline through small, consistent habits. Learn how to start your day with intention, how to maintain focus despite temptations and distractions, and how to build momentum through daily wins. Discover why motivation is temporary but discipline is permanent, and how to cultivate both.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center"><i data-lucide="heart" class="w-12 h-12 text-gold"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Character</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Developing Strong Character</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Character is the foundation upon which all lasting success is built. This article examines the core qualities that define strong character: integrity, honesty, courage, compassion, and humility. Learn how character is developed through consistent choices, how adversity shapes and strengthens character, and why character matters more than talent or intelligence in the long run. Explore how to identify your core values, live according to those values even when it's difficult, and inspire others through your example.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-gold to-goldLight flex items-center justify-center"><i data-lucide="book" class="w-12 h-12 text-navy"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Knowledge</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">The Power of Continuous Learning</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">In a rapidly changing world, the ability to learn continuously is more valuable than any fixed body of knowledge. This article explores different learning styles, how to adapt your learning methods to different subjects, and how to develop a genuine love for learning. Discover why reading widely expands your thinking, how to learn from failures and setbacks, and why intellectual curiosity is a trait that successful people consistently cultivate. Learn strategies for retaining what you read and transforming knowledge into practical wisdom.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center"><i data-lucide="users" class="w-12 h-12 text-gold"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Leadership</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Leadership Skills for Young Achievers</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Leadership is not about authority—it's about influence and inspiring others toward a common goal. This article explores how to develop leadership qualities while still young, starting with leading yourself before attempting to lead others. Learn how to communicate effectively, how to make decisions under pressure, and how to build trust and credibility among your peers. Discover why empathy is essential for leaders, how to handle conflict constructively, and why integrity is the foundation of all true leadership.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-gold to-goldLight flex items-center justify-center"><i data-lucide="shield-check" class="w-12 h-12 text-navy"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Integrity</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Living with Unwavering Integrity</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Integrity means doing the right thing even when no one is watching. This article explores what integrity truly means—aligning your actions with your values, being honest even when honesty is costly, and maintaining your principles under pressure. Learn why integrity is not negotiable for long-term success, how to recognize situations that test your integrity, and how to strengthen your commitment to doing what's right. Discover how integrity builds reputation, attracts opportunities, and creates the foundation for genuine self-respect.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center"><i data-lucide="trending-up" class="w-12 h-12 text-gold"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Growth</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Embracing Personal Growth</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Personal growth is a lifelong journey of becoming better than you were yesterday. This article explores the mindset required for genuine growth—viewing challenges as opportunities rather than threats, embracing feedback as valuable information, and understanding that struggle is part of the process. Learn how to step outside your comfort zone strategically, how to build resilience through adversity, and how to maintain momentum in your personal development journey. Discover why comparing yourself to others hinders growth while comparing yourself to your past self accelerates it.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-gold to-goldLight flex items-center justify-center"><i data-lucide="lightbulb" class="w-12 h-12 text-navy"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Innovation</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Thinking Creatively and Innovatively</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Innovation is about solving problems in new ways and seeing possibilities where others see limitations. This article explores techniques for creative thinking, how to generate innovative ideas, and how to evaluate which ideas are worth pursuing. Learn why asking better questions leads to better solutions, how to combine existing knowledge in new ways, and why diverse perspectives fuel innovation. Discover how to create an environment where creative thinking flourishes and how to bring your innovative ideas to fruition.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center"><i data-lucide="compass" class="w-12 h-12 text-gold"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Direction</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Finding Your Purpose and Direction</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Purpose gives your life direction and meaning. This article explores how to discover your purpose—what truly matters to you, what problems you want to solve, and how you want to contribute to the world. Learn why aligning your goals with your purpose creates sustainable motivation, how to explore different paths to find the right fit, and why your purpose may evolve as you grow. Discover how clarity of purpose simplifies decision-making and how pursuing meaningful work leads to greater fulfillment than pursuing success alone.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-gold to-goldLight flex items-center justify-center"><i data-lucide="award" class="w-12 h-12 text-navy"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Excellence</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Pursuing Excellence in Everything</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Excellence is not perfection; it's doing your absolute best with what you have. This article explores how to develop a commitment to excellence that extends to all areas of your life, not just the big things. Learn why excellence in small things builds excellence in big things, how to identify your standards and maintain them, and why excellence is a habit that becomes easier with practice. Discover how pursuing excellence differentiates you from the competition and creates opportunities that others miss.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center"><i data-lucide="layers" class="w-12 h-12 text-gold"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Basics</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Mastering the Fundamentals</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">Success is built on mastery of fundamentals. Whether in academics, sports, business, or any field, excellence begins with understanding and executing the basics flawlessly. This article explores why professionals in every field obsess over fundamentals, how to identify the core principles in any domain, and why mastering basics is not boring but liberating. Learn how solid fundamentals provide the foundation for advanced skills, why shortcuts with fundamentals lead to failure, and how to practice fundamentals in ways that build real mastery.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-gold to-goldLight flex items-center justify-center"><i data-lucide="focus" class="w-12 h-12 text-navy"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Focus</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">The Power of Deep Focus</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">In an age of constant distractions, the ability to focus deeply is a superpower. This article explores how to create the conditions for deep focus, how to protect your attention from the infinite distractions available, and why shallow work becomes less valuable as technology advances. Learn techniques for maintaining concentration during challenging tasks, how to structure your day to maximize focused time, and why deliberate practice requires sustained focus. Discover how deep focus leads to flow states where your best work happens almost effortlessly.</p>
+         </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+         <div class="h-40 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center"><i data-lucide="smile" class="w-12 h-12 text-gold"></i>
+         </div>
+         <div class="p-6">
+          <p class="text-gold text-xs font-bold tracking-widest uppercase mb-2">Well-Being</p>
+          <h3 class="font-serif text-xl font-bold text-navy mb-3">Balancing Success with Well-Being</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed mb-4">True success includes physical health, mental well-being, and emotional fulfillment. This article explores why taking care of your health is not separate from academic or professional success but essential to it. Learn why exercise improves cognitive function, how sleep quality affects learning and performance, and why emotional intelligence is crucial for sustainable success. Discover how to build habits that support holistic well-being while pursuing ambitious goals, and why the most successful people prioritize their health above almost everything else.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="testimonials-page" class="page-content absolute inset-0 w-full overflow-auto hidden" style="background: linear-gradient(180deg, #0a1628 0%, #132040 100%);">
+     <div class="min-h-full py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-16">
+        <p class="text-gold text-sm tracking-[0.3em] uppercase mb-3">Kind Words</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-white mb-4">Testimonials</h2>
+        <div class="divider-gold"></div>
+       </div>
+       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb is one of the most disciplined students. His consistency and character make him truly exceptional."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           S
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Senior Teacher</p>
+           <p class="text-white/40 text-xs">School Faculty</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"A young man of remarkable integrity. Labeeb is destined for greatness."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           M
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Mentor</p>
+           <p class="text-white/40 text-xs">Academic Advisor</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"We are proud of Labeeb. He carries our family name with honour and grace."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           F
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Family Elder</p>
+           <p class="text-white/40 text-xs">Syed Family</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"His focus and dedication in class are inspiring. Labeeb is a model student."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           P
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Principal</p>
+           <p class="text-white/40 text-xs">School Administration</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"In mathematics, Labeeb shows exceptional problem-solving ability and deep understanding."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           M
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Math Teacher</p>
+           <p class="text-white/40 text-xs">Faculty</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb's leadership in debates and competitions showcases his communication excellence."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           D
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Debate Coach</p>
+           <p class="text-white/40 text-xs">Activities Lead</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"His respect for teachers and peers is extraordinary. Character shines through everything he does."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           C
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Class Teacher</p>
+           <p class="text-white/40 text-xs">School Faculty</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb demonstrates maturity and wisdom unusual for his age. A true leader in the making."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           E
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">English Teacher</p>
+           <p class="text-white/40 text-xs">Faculty</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"His work ethic and commitment to excellence set him apart from his peers."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           S
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Science Teacher</p>
+           <p class="text-white/40 text-xs">Faculty</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"I am amazed by Labeeb's curiosity and how he asks such thoughtful questions in class."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           H
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">History Teacher</p>
+           <p class="text-white/40 text-xs">Faculty</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb is not just academically brilliant; he is a genuinely good human being."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           C
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Counselor</p>
+           <p class="text-white/40 text-xs">School Administration</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"His potential is limitless. Whatever Labeeb pursues, he will excel."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           U
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">University Mentor</p>
+           <p class="text-white/40 text-xs">Education Expert</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb embodies all the qualities we hope to see in the youth of Pakistan."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           L
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Local Leader</p>
+           <p class="text-white/40 text-xs">Community</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"As a peer, Labeeb inspires me to work harder and be better every day."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           A
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Classmate</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"His empathy and kindness make him a natural leader that people trust."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           F
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Friend</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb's dedication to his studies combined with his values is remarkable."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           T
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Tutor</p>
+           <p class="text-white/40 text-xs">Education</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"He helps struggling students without making them feel inferior. True leadership."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           P
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Peer</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"The combination of brilliance and humility in Labeeb is truly rare."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           A
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Academic Coordinator</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb's parents have raised an exceptional young man with strong values."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           N
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Neighbour</p>
+           <p class="text-white/40 text-xs">Community</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"I've never seen a student with such a clear vision and dedication at his age."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           C
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Career Counselor</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb is the kind of student who makes teaching rewarding."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           U
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Urdu Teacher</p>
+           <p class="text-white/40 text-xs">Faculty</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"His physical fitness, academic excellence, and character are all perfectly balanced."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           S
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Sports Coach</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb's approach to learning shows he will achieve anything he sets his mind to."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           C
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Computer Teacher</p>
+           <p class="text-white/40 text-xs">Faculty</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"His potential to become a business leader and public servant is crystal clear."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           B
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Business Mentor</p>
+           <p class="text-white/40 text-xs">Professional</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb represents the best of Pakistani youth—brilliant, principled, and ambitious."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           G
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Government Official</p>
+           <p class="text-white/40 text-xs">Professional</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"His respect for knowledge and continuous learning will take him far."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           L
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Librarian</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Every teacher would love to have more students like Labeeb in their classroom."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           V
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Vice Principal</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Labeeb's integrity and honesty are qualities we wish to see in all students."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           D
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Discipline Head</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+         <div class="flex items-center gap-1 mb-3"><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i><i data-lucide="star" class="w-4 h-4 text-gold" style="fill: #c9a84c;"></i>
+         </div>
+         <p class="text-white/60 text-sm leading-relaxed mb-4 italic">"Watching Labeeb grow has been a privilege. He's truly exceptional."</p>
+         <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-xs text-gold font-bold">
+           O
+          </div>
+          <div>
+           <p class="text-white text-sm font-semibold">Office Staff</p>
+           <p class="text-white/40 text-xs">School</p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="contact-page" class="page-content absolute inset-0 w-full overflow-auto hidden bg-white">
+     <div class="min-h-full py-24 flex items-center justify-center">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+       <p class="text-gold text-sm tracking-[0.3em] uppercase mb-3">Let's Connect</p>
+       <h2 class="font-serif text-4xl sm:text-5xl font-bold text-navy mb-4">Contact</h2>
+       <div class="divider-gold mb-10"></div>
+       <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+        <a href="mailto:labeebjan8@gmail.com" class="btn-premium inline-flex items-center gap-3 px-8 py-4 bg-navy text-white font-semibold text-sm tracking-wide rounded-full hover:bg-charcoal"><i data-lucide="mail" class="w-5 h-5 text-gold"></i> labeebjan8@gmail.com</a> <a href="https://www.facebook.com/share/1DvmsWpDgD/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn-premium inline-flex items-center gap-3 px-8 py-4 bg-gold text-navy font-semibold text-sm tracking-wide rounded-full hover:bg-goldLight"><i data-lucide="facebook" class="w-5 h-5"></i> Facebook Profile</a>
+       </div>
+      </div>
+     </div>
+    </section>
+   </div>
+   <footer class="w-full py-8 flex-shrink-0" style="background: #0a1628;">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+     <p class="font-serif text-xl text-gold mb-2">Syed Labeeb Jehanzeb</p>
+     <div class="divider-gold mb-4"></div>
+     <p id="footer-text" class="text-white/40 text-sm tracking-widest uppercase">Academic Excellence · Discipline · Ambition</p>
+     <p class="text-white/20 text-xs mt-4">© 2026 All Rights Reserved</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+const defaultConfig = {
+  hero_name: 'Syed Labeeb Jehanzeb',
+  hero_subtitle: 'Academic Excellence',
+  hero_tagline: 'A dedicated 10-year-old from Mardan, Pakistan, known for discipline, consistency, character, and academic excellence.',
+  about_text: 'Syed Labeeb Jehanzeb is a student of exceptional character, driven by an unwavering commitment to discipline, hard work, and academic excellence.',
+  goals_text: 'With a strong commitment to discipline, excellence, and continuous growth, I aspire to build a successful future as a businessman while also pursuing the path of a CSS officer.',
+  quote_text: '"The future belongs to those who believe in the beauty of their dreams and pursue them with unwavering discipline."',
+  footer_text: 'Academic Excellence · Discipline · Ambition',
+  blogs_intro: 'A collection of articles on academic excellence, personal development, and achieving success through discipline and dedication.',
+};
+
+if (window.elementSdk) {
+  window.elementSdk.init({
+    defaultConfig,
+    onConfigChange: async (config) => {
+      const c = { ...defaultConfig, ...config };
+      document.getElementById('hero-name').innerHTML = c.hero_name.split(' ').slice(0, -1).join(' ') + '<br><span class="gold-shimmer">' + c.hero_name.split(' ').pop() + '</span>';
+      document.getElementById('hero-subtitle').textContent = c.hero_subtitle;
+      document.getElementById('hero-tagline').textContent = c.hero_tagline;
+      document.getElementById('about-text').textContent = c.about_text;
+      document.getElementById('goals-text').textContent = c.goals_text;
+      document.getElementById('quote-text').textContent = c.quote_text;
+      document.getElementById('footer-text').textContent = c.footer_text;
+      document.getElementById('blogs-intro').textContent = c.blogs_intro;
+    },
+    mapToCapabilities: () => ({recolorables: [], borderables: [], fontEditable: undefined, fontSizeable: undefined}),
+    mapToEditPanelValues: (config) => new Map([
+      ['hero_name', config.hero_name || defaultConfig.hero_name],
+      ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle],
+      ['hero_tagline', config.hero_tagline || defaultConfig.hero_tagline],
+      ['about_text', config.about_text || defaultConfig.about_text],
+      ['goals_text', config.goals_text || defaultConfig.goals_text],
+      ['quote_text', config.quote_text || defaultConfig.quote_text],
+      ['footer_text', config.footer_text || defaultConfig.footer_text],
+      ['blogs_intro', config.blogs_intro || defaultConfig.blogs_intro],
+    ])
+  });
+}
+
+document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+  document.getElementById('mobile-menu').classList.toggle('hidden');
+});
+
+function closeMobileMenu() {
+  document.getElementById('mobile-menu').classList.add('hidden');
+}
+
+function navigate(pageName) {
+  document.querySelectorAll('.page-content').forEach(p => p.classList.add('hidden'));
+  const page = document.getElementById(pageName + '-page');
+  if (page) {
+    page.classList.remove('hidden');
+    page.style.animation = 'slideInRight 0.5s ease-out';
+  }
+  closeMobileMenu();
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  navigate('home');
+  lucide.createIcons();
+});
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9de6852931a32097',t:'MTc3Mzg2MDg0NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
